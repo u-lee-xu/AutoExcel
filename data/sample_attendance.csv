@@ -1,0 +1,8 @@
+student_id,name,class,date,status,hours
+1001,张三,1A,2025-12-01,absent,2
+1001,张三,1A,2025-12-02,present,0
+1002,李四,1A,2025-12-01,absent,1
+1003,王五,1A,2025-12-01,late,0
+1002,李四,1A,2025-12-03,absent,2
+1001,张三,1A,2025-12-05,absent,4
+1004,赵六,1B,2025-12-01,present,0

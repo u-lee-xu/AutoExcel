@@ -1,0 +1,8 @@
+# Core dependencies
+pandas
+openpyxl
+xlsxwriter
+pytest
+# Optional for charts
+# matplotlib
+# seaborn
